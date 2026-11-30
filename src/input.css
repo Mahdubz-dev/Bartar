@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme{
+    --font-sans: "Arimo", "Inter Tight", "Playfair Display";
+    --color-brand: #4A32E3;
+}
+
+* {
+    font-family: var(--font-sans);
+}
+
+@utility kontainer{
+    @apply max-w-360 flex items-center mx-auto p-3;
+}
+
+@utility flex-center{
+    @apply flex items-center;
+}
+
+@utility border-below{
+    @apply border-b border-gray-200;
+}
+
+@utility btn-border{
+    @apply rounded-full border border-gray-200;
+}
