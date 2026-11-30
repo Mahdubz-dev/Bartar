@@ -86,13 +86,13 @@
     </div>
 
     <!-- Header -->
-    <header class="border-below">
+    <header class="border-below relative">
         <div class="kontainer justify-between">
 
             <!-- Desktop Search -->
             <div class="hidden lg:block relative">
                 <input type="text" placeholder="Search products"
-                    class="w-70 btn-border px-4 py-3 text-sm placeholder:text-gray-500">
+                    class="w-70 btn-border px-4 py-3 text-sm placeholder:text-gray-500 inset-shadow-[0_-5px_15px_0.5px]/50 inset-shadow-brand/50">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
                     class="size-5 pointer-events-none absolute right-4 top-3">
                     <path fill-rule="evenodd"
@@ -160,9 +160,55 @@
             <input 
                 type="text" 
                 placeholder="Search products"
-                class="w-full btn-border py-3 px-4 text-sm">
+                class="w-full btn-border py-3 px-4 text-sm inset-shadow-[0_-5px_15px_0.5px]/50 inset-shadow-brand/50">
         </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:block w-fit absolute left-1/2 -translate-x-1/2 px-6 py-4 border border-gray-200 shadow-2xl shadow-brand/50 border-t-0 rounded-br-xl rounded-bl-xl text-xs tracking-widest">
+            <ul class="flex-center gap-7">
+                <li>
+                    <a href="#" class="flex-center gap-2">
+                        CATEGORIES
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                            <path fill-rule="evenodd"
+                                d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="flex-center gap-2">
+                        BRANDS
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                            <path fill-rule="evenodd"
+                                d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        FLASH SALE
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        TOP SALES
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        CONTACT US
+                    </a>
+                </li>
+            </ul>
+        </nav>
     </header>
+
+    <!-- Hero Section -->
+    <section>
+
+    </section>
 </body>
 
 </html>
