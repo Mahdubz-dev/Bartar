@@ -10,7 +10,7 @@
 }
 
 @utility kontainer{
-    @apply max-w-360 flex items-center mx-auto p-3;
+    @apply max-w-360 mx-auto p-3;
 }
 
 @utility flex-center{
