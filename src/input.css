@@ -24,3 +24,17 @@
 @utility btn-border{
     @apply rounded-full border border-gray-200;
 }
+
+@media (min-width: 1024px) and (max-width: 1245px) {
+
+    .hero-bg {
+        height: 150%;
+        width: 103%;
+    }
+
+    .hero-product {
+        left: 10%;
+        width: 90%;
+    }
+
+}
